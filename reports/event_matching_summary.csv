@@ -1,0 +1,3 @@
+detector,n_onsets,n_matched_onsets,event_onset_hit_fraction_24h,median_matched_delay_h,n_episodes,unmatched_episodes,observation_days,unmatched_episodes_per_day,false_positive_count_proven,blind_test
+robust_change_baseline,19,18,0.9473684210526315,7.625,599,581,365,1.5917808219178082,False,False
+isolation_forest,19,19,1.0,9.5,493,474,365,1.2986301369863014,False,False

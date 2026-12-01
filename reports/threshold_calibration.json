@@ -1,0 +1,11 @@
+{
+  "quantile": 0.99,
+  "training_period": "2018 Jan-Jun",
+  "calibration_period": "2018 Jul-Dec",
+  "chosen_using_event_labels": false,
+  "reference_known_to_contain_leaks": true,
+  "thresholds": {
+    "robust_change_baseline": 120000.00000000455,
+    "isolation_forest": 0.12105465213349516
+  }
+}

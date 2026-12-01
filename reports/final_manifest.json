@@ -1,0 +1,112 @@
+{
+  "title": "Day 46 Water Network Anomaly Detection \u2014 final research",
+  "data_source": "BattLeDIM official Zenodo 4017659",
+  "csv_root": "/kaggle/input/datasets/loliwibu/waterusage-anomaly-dataset",
+  "metadata_root": "/kaggle/input/datasets/loliwibu/battledim-official-event-metadata",
+  "source_sha256_model_a": {
+    "2018_Leakages.csv": "e1abd9d549a18880d8ae704dc90c06c8a3d5aecbd2541fa091548ef392084ba6",
+    "2018_SCADA_Flows.csv": "7f7e8625c9d92b083ee079a54cffb9ef803876de1e35017c1da0455968daf3ff",
+    "2018_SCADA_Levels.csv": "a1fc5f0229448a620b6220f4d079b3162a255b3070acdce448608fbfc760903c",
+    "2018_SCADA_Pressures.csv": "7782d890a7195699be94ddc01cba392da7ca285908afff619065a9616e04dcae",
+    "2018_SCADA_Demands.csv": "713d9f03ff94128f44c7d8036a032cc1d7eebcbbc94fda9def2bbc3efc047dd5",
+    "2019_Leakages.csv": "b2ffe56b6c2f3b6cdb6aae9aeb30b9c425ba911fff8e3716ae543a56ff7576cd",
+    "2019_SCADA_Flows.csv": "c709ea5ecc03197e1fe70cf4c2de7225f71015acb50a7445ed7765b5029f7f15",
+    "2019_SCADA_Levels.csv": "00624e97b72e63233beeccb48db528d43e59a87b116d0295d5c2a206ee0e75a8",
+    "2019_SCADA_Pressures.csv": "a4af6616059cc9b366bbab76d880b2c772df544970c6ff4d4a29a58704ce05b1",
+    "2019_SCADA_Demands.csv": "004266aa039833b5ae0f37740487db4d90216d2ee947f14871c5d5d3f89b4151"
+  },
+  "source_sha256_model_b": {
+    "2018_SCADA_Flows.csv": {
+      "sha256": "7f7e8625c9d92b083ee079a54cffb9ef803876de1e35017c1da0455968daf3ff",
+      "bytes": 4023420
+    },
+    "2018_SCADA_Levels.csv": {
+      "sha256": "a1fc5f0229448a620b6220f4d079b3162a255b3070acdce448608fbfc760903c",
+      "bytes": 2721000
+    },
+    "2018_SCADA_Pressures.csv": {
+      "sha256": "7782d890a7195699be94ddc01cba392da7ca285908afff619065a9616e04dcae",
+      "bytes": 22593812
+    },
+    "2019_SCADA_Flows.csv": {
+      "sha256": "c709ea5ecc03197e1fe70cf4c2de7225f71015acb50a7445ed7765b5029f7f15",
+      "bytes": 4130511
+    },
+    "2019_SCADA_Levels.csv": {
+      "sha256": "00624e97b72e63233beeccb48db528d43e59a87b116d0295d5c2a206ee0e75a8",
+      "bytes": 2720780
+    },
+    "2019_SCADA_Pressures.csv": {
+      "sha256": "a4af6616059cc9b366bbab76d880b2c772df544970c6ff4d4a29a58704ce05b1",
+      "bytes": 22606417
+    }
+  },
+  "metadata_md5": {
+    "dataset_configuration.yaml": "48486401f5b4d0447023f5ce5d242c52",
+    "README.txt": "7ad5cdc2eebfe78197a3412e80d07ddc"
+  },
+  "model_a": {
+    "selected_2018_cv_model": "mean_baseline",
+    "2018_cv_mae": 8.062187037316471,
+    "2019_exploratory_mae": 49.33511058067348,
+    "2019_exploratory_r2": -2.3955238919365645,
+    "model_a_sha256": "fd1b4ab1adfa37c8a67947a058f708c423b6fff826338847afc330bfc3dbbf4f"
+  },
+  "model_b_2019_exploratory": {
+    "robust_change_baseline": {
+      "n_onsets": 19,
+      "n_matched_onsets": 18,
+      "event_onset_hit_fraction_24h": 0.9473684210526315,
+      "median_matched_delay_h": 7.625,
+      "n_episodes": 599,
+      "unmatched_episodes": 581,
+      "observation_days": 365,
+      "unmatched_episodes_per_day": 1.5917808219178082,
+      "false_positive_count_proven": false,
+      "blind_test": false
+    },
+    "isolation_forest": {
+      "n_onsets": 19,
+      "n_matched_onsets": 19,
+      "event_onset_hit_fraction_24h": 1.0,
+      "median_matched_delay_h": 9.5,
+      "n_episodes": 493,
+      "unmatched_episodes": 474,
+      "observation_days": 365,
+      "unmatched_episodes_per_day": 1.2986301369863014,
+      "false_positive_count_proven": false,
+      "blind_test": false
+    }
+  },
+  "chance_alignment_control": [
+    {
+      "detector": "robust_change_baseline",
+      "observed_matched_onsets": 18,
+      "null_mean_matched_onsets": 18.57,
+      "null_median_matched_onsets": 19.0,
+      "null_max_matched_onsets": 19,
+      "null_p_ge_observed_with_plus_one": 0.945273631840796,
+      "null_test_description": "200 whole-day circular shifts of 2019 alert readings; exploratory"
+    },
+    {
+      "detector": "isolation_forest",
+      "observed_matched_onsets": 19,
+      "null_mean_matched_onsets": 17.215,
+      "null_median_matched_onsets": 17.0,
+      "null_max_matched_onsets": 19,
+      "null_p_ge_observed_with_plus_one": 0.13930348258706468,
+      "null_test_description": "200 whole-day circular shifts of 2019 alert readings; exploratory"
+    }
+  ],
+  "not_blind": true,
+  "deployment_ready": false,
+  "method_note": "Model A estimates leakage magnitude; Model B scores unusual SCADA changes and matches episode onsets only retrospectively.",
+  "limitations": [
+    "2019 inspected in prior work",
+    "2018 model B reference includes leaks",
+    "Model A distribution shift 2018 to 2019",
+    "Onset matching does not establish causation",
+    "Many unmatched alarms",
+    "No independent network test"
+  ]
+}

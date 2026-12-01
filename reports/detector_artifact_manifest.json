@@ -1,0 +1,12 @@
+{
+  "robust_change_baseline": {
+    "file": "robust_change_baseline_detector.joblib",
+    "sha256": "bdf2fb40d6ac30897afc90b28661ee55d88214e30929095eef82b800b60c8ece",
+    "bytes": 1539
+  },
+  "isolation_forest": {
+    "file": "isolation_forest_detector.joblib",
+    "sha256": "14100c2ab07f1d0dbaf32dd58ecbf04fa4d6aac12debc9f83cc40f164901d95d",
+    "bytes": 1547622
+  }
+}

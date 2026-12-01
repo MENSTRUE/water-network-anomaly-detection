@@ -1,0 +1,48 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+runs/
+wandb/
+mlruns/
+datasets/
+data/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw data / archives
+dataset/
+datasets/
+data/
+*.zip
+*.7z
+*.rar
+*.parquet
+*.xlsx
+
+# Local outputs
+kaggle/working/
+.DS_Store
+Thumbs.db

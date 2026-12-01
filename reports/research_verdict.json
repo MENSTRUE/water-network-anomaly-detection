@@ -1,0 +1,49 @@
+{
+  "project": "Day46 BattLeDIM Event-Onset Research V6",
+  "experiment_complete": true,
+  "official_event_count": 33,
+  "2018_event_onsets": 14,
+  "2019_event_onsets": 19,
+  "evaluated_period": "2019 exploratory, reused (NOT blind)",
+  "goal": "SCADA abnormal-change alarm episode matching to official leak onset within 24h",
+  "reference_contains_known_leaks": true,
+  "alarm_event_match_is_causal_evidence": false,
+  "unmatched_episodes_are_proven_false_alarms": false,
+  "model_a_v5_unchanged": true,
+  "selection_on_2019": false,
+  "detector_metrics": {
+    "robust_change_baseline": {
+      "n_onsets": 19,
+      "n_matched_onsets": 18,
+      "event_onset_hit_fraction_24h": 0.9473684210526315,
+      "median_matched_delay_h": 7.625,
+      "n_episodes": 599,
+      "unmatched_episodes": 581,
+      "observation_days": 365,
+      "unmatched_episodes_per_day": 1.5917808219178082,
+      "false_positive_count_proven": false,
+      "blind_test": false
+    },
+    "isolation_forest": {
+      "n_onsets": 19,
+      "n_matched_onsets": 19,
+      "event_onset_hit_fraction_24h": 1.0,
+      "median_matched_delay_h": 9.5,
+      "n_episodes": 493,
+      "unmatched_episodes": 474,
+      "observation_days": 365,
+      "unmatched_episodes_per_day": 1.2986301369863014,
+      "false_positive_count_proven": false,
+      "blind_test": false
+    }
+  },
+  "deployment_ready": false,
+  "limitations": [
+    "No clean normal-only training period",
+    "Multiple overlapping and persistent leaks",
+    "24-hour detection window and 6-hour grouping are predefined research conventions",
+    "2019 already seen in earlier project versions",
+    "Unmatched alert episodes not equivalent to verified false positive leaks",
+    "No pipe localization, no external network validation"
+  ]
+}

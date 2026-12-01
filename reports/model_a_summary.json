@@ -1,0 +1,93 @@
+{
+  "task": "Same-time + past-SCADA total leakage flow nowcasting in m3/h",
+  "selected_on": "2018 chronological CV only",
+  "selected": "mean_baseline",
+  "feature_set": "base",
+  "2018_cv": [
+    {
+      "candidate": "mean_baseline",
+      "mean_mae": 8.062187037316471,
+      "mean_rmse": 10.488047199180832,
+      "mae_std": 1.0700762544191131
+    },
+    {
+      "candidate": "hgb_temporal",
+      "mean_mae": 8.8610991242734,
+      "mean_rmse": 11.471611344058422,
+      "mae_std": 2.570308161794224
+    },
+    {
+      "candidate": "hgb_current",
+      "mean_mae": 9.822367283691706,
+      "mean_rmse": 12.90596924179719,
+      "mae_std": 1.6589557385845275
+    },
+    {
+      "candidate": "ridge_current",
+      "mean_mae": 13.612247255424924,
+      "mean_rmse": 18.424942004031525,
+      "mae_std": 3.65435409936067
+    },
+    {
+      "candidate": "ridge_temporal",
+      "mean_mae": 13.971398256034893,
+      "mean_rmse": 19.303004193379536,
+      "mae_std": 5.307427342376531
+    }
+  ],
+  "2019_exploratory_all_candidates": {
+    "mean_baseline": {
+      "n": 104832,
+      "mae": 49.33511058067348,
+      "rmse": 58.57059991620488,
+      "r2": -2.3955238919365645,
+      "bias": -49.19563043727106,
+      "actual_mean": 74.7898184714591,
+      "pred_mean": 25.594188034188043
+    },
+    "ridge_current": {
+      "n": 104832,
+      "mae": 39.47702438046231,
+      "rmse": 47.97967360608507,
+      "r2": -1.2785681600636485,
+      "bias": -39.360178569326486,
+      "actual_mean": 74.7898184714591,
+      "pred_mean": 35.42963990213261
+    },
+    "hgb_current": {
+      "n": 104832,
+      "mae": 39.902345231956474,
+      "rmse": 47.62366573546948,
+      "r2": -1.244879781597887,
+      "bias": -39.82369888483776,
+      "actual_mean": 74.7898184714591,
+      "pred_mean": 34.96611958662134
+    },
+    "ridge_temporal": {
+      "n": 104832,
+      "mae": 28.632125480434077,
+      "rmse": 35.30752497278456,
+      "r2": -0.23390577213063968,
+      "bias": -28.338999406693386,
+      "actual_mean": 74.7898184714591,
+      "pred_mean": 46.45081906476571
+    },
+    "hgb_temporal": {
+      "n": 104832,
+      "mae": 32.2999349503118,
+      "rmse": 39.947097778938,
+      "r2": -0.5794937476818685,
+      "bias": -31.956290088475132,
+      "actual_mean": 74.7898184714591,
+      "pred_mean": 42.83352838298396
+    }
+  },
+  "2019_reused_not_blind": true,
+  "independent_test_available": false,
+  "no_2019_training_labels_used": true,
+  "limitations": [
+    "Simulation only",
+    "Large year-to-year target shift",
+    "2019 evaluated in earlier versions"
+  ]
+}
